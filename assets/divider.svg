@@ -1,19 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="16" viewBox="0 0 480 16">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="18" viewBox="0 0 480 18" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="dl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d97757" stop-opacity="0"/>
+      <stop offset="1" stop-color="#d97757" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="dr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d97757" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#d97757" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="sg" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
   <style>
-    .line { stroke: #57606a; stroke-width: 0.5; }
-    .dot { fill: #57606a; }
-    .star { fill: #57606a; }
-    @media (prefers-color-scheme: dark) {
-      .line { stroke: #484f58; }
-      .dot { fill: #484f58; }
-      .star { fill: #484f58; }
-    }
+    @keyframes tw { 0%,100% { opacity:.65 } 50% { opacity:1 } }
+    .star { animation: tw 3s ease-in-out infinite; }
   </style>
-  <line class="line" x1="40" y1="8" x2="208" y2="8"/>
-  <circle class="dot" cx="216" cy="8" r="1.2"/>
-  <circle class="dot" cx="228" cy="5" r="0.8"/>
-  <polygon class="star" points="240,3 241.5,6.5 245,7 242,9.5 243,13 240,11 237,13 238,9.5 235,7 238.5,6.5"/>
-  <circle class="dot" cx="252" cy="5" r="0.8"/>
-  <circle class="dot" cx="264" cy="8" r="1.2"/>
-  <line class="line" x1="272" y1="8" x2="440" y2="8"/>
+  <line x1="46" y1="9" x2="214" y2="9" stroke="url(#dl)" stroke-width="1"/>
+  <circle cx="224" cy="9" r="1.1" fill="#d97757" opacity="0.7"/>
+  <path class="star" filter="url(#sg)" fill="#e0965f"
+        d="M240 2.5 L241.7 7.3 L246.5 9 L241.7 10.7 L240 15.5 L238.3 10.7 L233.5 9 L238.3 7.3 Z"/>
+  <circle cx="256" cy="9" r="1.1" fill="#d97757" opacity="0.7"/>
+  <line x1="266" y1="9" x2="434" y2="9" stroke="url(#dr)" stroke-width="1"/>
 </svg>

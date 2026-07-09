@@ -1,15 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="32" viewBox="0 0 480 32">
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="46" viewBox="0 0 470 46" role="img" aria-label="Builder of things. Wharton. Naval Aviator.">
   <style>
-    text {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 14px;
-      font-weight: 600;
-      letter-spacing: 0.5px;
-      fill: #24292f;
-    }
-    @media (prefers-color-scheme: dark) {
-      text { fill: #e6edf3; }
-    }
+    .w { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+         font-size: 14px; font-weight: 600; letter-spacing: 0.6px; }
   </style>
-  <text x="50%" y="20" text-anchor="middle">Builder of things. Wharton. Naval Aviator.</text>
+  <rect x="1" y="1" width="468" height="44" rx="22" fill="#0d1117" stroke="#20262e" stroke-width="1.5"/>
+  <text class="w" x="50%" y="28" text-anchor="middle" xml:space="preserve"><tspan fill="#ede1d0">Builder of things</tspan><tspan fill="#d97757">   ·   </tspan><tspan fill="#ede1d0">Wharton</tspan><tspan fill="#d97757">   ·   </tspan><tspan fill="#ede1d0">Naval Aviator</tspan></text>
 </svg>
