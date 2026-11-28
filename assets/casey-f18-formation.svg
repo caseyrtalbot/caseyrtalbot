@@ -35,9 +35,9 @@
       font-size: 13px;
       white-space: pre;
     }
-    .s { opacity: 0.76; }
-    .m { opacity: 0.56; }
-    .d { opacity: 0.36; }
+    .s { fill-opacity: 0.76; }
+    .m { fill-opacity: 0.56; }
+    .d { fill-opacity: 0.36; }
     @keyframes burnpulse { 0%,100% { opacity: .82 } 50% { opacity: 1 } }
     .burn1 { animation: burnpulse 2.4s ease-in-out infinite; }
     .burn2 { animation: burnpulse 2.4s ease-in-out -0.9s infinite; }
