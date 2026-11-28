@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="588" height="806" viewBox="0 0 588 806" role="img" aria-labelledby="t d">
-  <title id="t">CASEY</title>
-  <desc id="d">CASEY in block letters above a fighter jet with a glowing afterburner.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="868" height="1049" viewBox="0 0 868 1049" role="img" aria-labelledby="t d">
+  <title id="t">CASEY — Two U.S. Navy F/A-18s in Formation</title>
+  <desc id="d">CASEY in block letters above two U.S. Navy F/A-18 Super Hornets climbing in tight right-echelon formation with glowing twin afterburners above a sculpted cloud deck.</desc>
   <defs>
-    <linearGradient id="flame" gradientUnits="userSpaceOnUse" x1="0" y1="24" x2="0" y2="780">
+    <linearGradient id="flame" gradientUnits="userSpaceOnUse" x1="0" y1="31" x2="0" y2="1020">
       <stop offset="0"    stop-color="#f4ead9"/>
       <stop offset="0.16" stop-color="#ecc79a"/>
       <stop offset="0.34" stop-color="#e29e69"/>
@@ -10,68 +10,130 @@
       <stop offset="0.80" stop-color="#c25c40"/>
       <stop offset="1"    stop-color="#a2472f"/>
     </linearGradient>
-    <linearGradient id="burn" gradientUnits="userSpaceOnUse" x1="0" y1="724" x2="0" y2="780">
-      <stop offset="0"   stop-color="#fff4e2"/>
-      <stop offset="0.5" stop-color="#ffca7a"/>
-      <stop offset="1"   stop-color="#ff8a4c"/>
+    <linearGradient id="burn1" gradientUnits="userSpaceOnUse" x1="0" y1="601" x2="0" y2="705">
+      <stop offset="0"    stop-color="#fff4e2"/>
+      <stop offset="0.48" stop-color="#ffca7a"/>
+      <stop offset="1"    stop-color="#ff8a4c"/>
+    </linearGradient>
+    <linearGradient id="burn2" gradientUnits="userSpaceOnUse" x1="0" y1="736" x2="0" y2="840">
+      <stop offset="0"    stop-color="#fff4e2"/>
+      <stop offset="0.48" stop-color="#ffca7a"/>
+      <stop offset="1"    stop-color="#ff8a4c"/>
     </linearGradient>
     <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="1.6" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <filter id="hot" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4.2" result="b"/>
+      <feGaussianBlur stdDeviation="3.8" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
   <style>
-    text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace; font-size: 16px; white-space: pre; }
+    text {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;
+      font-size: 13px;
+      white-space: pre;
+    }
+    .s { opacity: 0.76; }
+    .m { opacity: 0.56; }
+    .d { opacity: 0.36; }
     @keyframes burnpulse { 0%,100% { opacity: .82 } 50% { opacity: 1 } }
-    .burn { animation: burnpulse 2.4s ease-in-out infinite; }
+    .burn1 { animation: burnpulse 2.4s ease-in-out infinite; }
+    .burn2 { animation: burnpulse 2.4s ease-in-out -0.9s infinite; }
   </style>
-  <rect x="0.75" y="0.75" width="586.5" height="804.5" rx="14" fill="#0d1117" stroke="#20262e" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="866.5" height="1047.5" rx="14" fill="#0d1117" stroke="#20262e" stroke-width="1.5"/>
   <text xml:space="preserve" fill="url(#flame)" filter="url(#soft)" font-weight="700">
-      <tspan x="30" y="40">         ██████╗ █████╗ ███████╗███████╗██╗   ██╗</tspan>
-      <tspan x="30" y="60">        ██╔════╝██╔══██╗██╔════╝██╔════╝╚██╗ ██╔╝</tspan>
-      <tspan x="30" y="80">        ██║     ███████║███████╗█████╗   ╚████╔╝</tspan>
-      <tspan x="30" y="100">        ██║     ██╔══██║╚════██║██╔══╝    ╚██╔╝</tspan>
-      <tspan x="30" y="120">        ╚██████╗██║  ██║███████╗███████╗   ██║</tspan>
-      <tspan x="30" y="140">         ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝</tspan>
+    <tspan x="26" y="41">                                ██████╗ █████╗ ███████╗███████╗██╗   ██╗</tspan>
+    <tspan x="26" y="56">                               ██╔════╝██╔══██╗██╔════╝██╔════╝╚██╗ ██╔╝</tspan>
+    <tspan x="26" y="71">                               ██║     ███████║███████╗█████╗   ╚████╔╝</tspan>
+    <tspan x="26" y="86">                               ██║     ██╔══██║╚════██║██╔══╝    ╚██╔╝</tspan>
+    <tspan x="26" y="101">                               ╚██████╗██║  ██║███████╗███████╗   ██║</tspan>
+    <tspan x="26" y="116">                                ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝</tspan>
   </text>
   <text xml:space="preserve" fill="url(#flame)">
-      <tspan x="30" y="160"></tspan>
-      <tspan x="30" y="180">                           /\                *</tspan>
-      <tspan x="30" y="200">                  |  |</tspan>
-      <tspan x="30" y="220">           *              |  |</tspan>
-      <tspan x="30" y="240">                         .'  '.</tspan>
-      <tspan x="30" y="260">                         |    |             .</tspan>
-      <tspan x="30" y="280">                         |    |</tspan>
-      <tspan x="30" y="300">                         | /\ |</tspan>
-      <tspan x="30" y="320">           .           .' |__|'.</tspan>
-      <tspan x="30" y="340">                       |  |  |  |</tspan>
-      <tspan x="30" y="360">                      .'  |  |  '.          *</tspan>
-      <tspan x="30" y="380">                 /\   |   \__/   |   /\</tspan>
-      <tspan x="30" y="400">                |  |  |   |  |   |  |  |</tspan>
-      <tspan x="30" y="420">            /|  |  |,-\   |  |   /-,|  |  |\</tspan>
-      <tspan x="30" y="440">            ||  |,-'   |  |  |  |   '-,|  ||</tspan>
-      <tspan x="30" y="460">            ||-'       |  |  |  |       '-||        *</tspan>
-      <tspan x="30" y="480">|\     _,-'            |  |  |  |           '-,_     /|</tspan>
-      <tspan x="30" y="500">||  ,-'   _            |  |  |  |               '-,  ||</tspan>
-      <tspan x="30" y="520">||-'    =(*)=          |  |  |  |                  '-||</tspan>
-      <tspan x="30" y="540">||                     |  \  /  |                    ||</tspan>
-      <tspan x="30" y="560">|\________....-------- \   ||   /--------....________/|</tspan>
-      <tspan x="30" y="580">                       /|  ||  |\</tspan>
-      <tspan x="30" y="600">                      / |  ||  | \</tspan>
-      <tspan x="30" y="620">                     /  |  \/  |  \</tspan>
-      <tspan x="30" y="640">                    /   |      |   \</tspan>
-      <tspan x="30" y="660">                  //   .|      |.   \\</tspan>
-      <tspan x="30" y="680">                .' |_./ |      | \._| '.</tspan>
-      <tspan x="30" y="700">               /     _.-|||  |||-._     \</tspan>
-      <tspan x="30" y="720">               \__.-'   \||/\||/   '-.__/</tspan>
+    <tspan x="26" y="41">           <tspan class="s">*                                                                                </tspan><tspan class="m">·</tspan></tspan>
+    <tspan x="26" y="56">                     <tspan class="m">·</tspan></tspan>
+    <tspan x="26" y="71">                                                                                      <tspan class="s">*</tspan></tspan>
+    <tspan x="26" y="86">               <tspan class="m">+</tspan></tspan>
+    <tspan x="26" y="101">                                                                                               <tspan class="m">+</tspan></tspan>
+    <tspan x="26" y="116">        <tspan class="d">.</tspan></tspan>
+    <tspan x="26" y="131">                                                                                  <tspan class="d">.</tspan></tspan>
+    <tspan x="26" y="161">                 <tspan class="m">·            </tspan><tspan class="s">|                        *</tspan></tspan>
+    <tspan x="26" y="176">                             / \                                                        <tspan class="m">·</tspan></tspan>
+    <tspan x="26" y="191">                            /<tspan class="m">·  </tspan>\</tspan>
+    <tspan x="26" y="206">                            |<tspan class="m">·  </tspan>|             <tspan class="d">.</tspan></tspan>
+    <tspan x="26" y="221">    <tspan class="m">+                      </tspan>/|/<tspan class="s">░</tspan>\|\</tspan>
+    <tspan x="26" y="236">                           ||<tspan class="s">░▒░</tspan>||                                                               <tspan class="s">*</tspan></tspan>
+    <tspan x="26" y="251">                         ,'<tspan class="m">·</tspan>|<tspan class="s">░▒▓</tspan>|<tspan class="m">·</tspan>',</tspan>
+    <tspan x="26" y="266">                        /<tspan class="m">·░ </tspan>|<tspan class="s">░▒▓</tspan>| <tspan class="m">░·</tspan>\                       <tspan class="m">·</tspan></tspan>
+    <tspan x="26" y="281">                       /<tspan class="m">·░░ </tspan>|<tspan class="s">░▒▓</tspan>| <tspan class="m">░░·</tspan>\</tspan>
+    <tspan x="26" y="296">                      |<tspan class="m">·░░</tspan><tspan class="s">: </tspan>\<tspan class="s">░▒▓</tspan>/ <tspan class="s">:</tspan><tspan class="m">░░·</tspan>|                                   <tspan class="s">|                   </tspan><tspan class="d">.</tspan></tspan>
+    <tspan x="26" y="311">                      |<tspan class="m">·░░</tspan><tspan class="s">:  </tspan>\_/  <tspan class="s">:</tspan><tspan class="m">░░·</tspan>|                                  / \</tspan>
+    <tspan x="26" y="326">                     /<tspan class="m">·░░░</tspan><tspan class="s">:  </tspan>|<tspan class="m">·</tspan>|  <tspan class="s">:</tspan><tspan class="m">░░░·</tspan>\                                /<tspan class="m">·  </tspan>\</tspan>
+    <tspan x="26" y="341">                   ,'<tspan class="m">·░░░░  </tspan>/|<tspan class="m">·</tspan>|\  <tspan class="m">░░░░·</tspan>',                              |<tspan class="m">·  </tspan>|</tspan>
+    <tspan x="26" y="356">                ,-'<tspan class="m">·░░░░   </tspan>| |<tspan class="m">·</tspan>| |   <tspan class="m">░░░░·</tspan>'-,                          /|/<tspan class="s">░</tspan>\|\</tspan>
+    <tspan x="26" y="371">   <tspan class="m">·         </tspan>,-'<tspan class="m">·░░░░  :   </tspan>| |<tspan class="m">·</tspan>| |   <tspan class="m">:  ░░░░·</tspan>'-,                       ||<tspan class="s">░▒░</tspan>||</tspan>
+    <tspan x="26" y="386">          ^,'<tspan class="m">·░░░  :   </tspan><tspan class="d">·   </tspan>| |<tspan class="m">·</tspan>| |   <tspan class="d">·   </tspan><tspan class="m">:  ░░░·</tspan>',^                  ,'<tspan class="m">·</tspan>|<tspan class="s">░▒▓</tspan>|<tspan class="m">·</tspan>',</tspan>
+    <tspan x="26" y="401">         /|·<tspan class="m">░░     :       </tspan>| |<tspan class="m">·</tspan>| |       <tspan class="m">:     ░░</tspan>·|\                /<tspan class="m">·░ </tspan>|<tspan class="s">░▒▓</tspan>| <tspan class="m">░·</tspan>\</tspan>
+    <tspan x="26" y="416">         ||     =(*)=      | |<tspan class="m">·</tspan>| |       <tspan class="m">:        </tspan>||               /<tspan class="m">·░░ </tspan>|<tspan class="s">░▒▓</tspan>| <tspan class="m">░░·</tspan>\                 <tspan class="m">+</tspan></tspan>
+    <tspan x="26" y="431">         ||     <tspan class="m">·  :       </tspan>| |<tspan class="m">·</tspan>| |       <tspan class="m">:        </tspan>||              |<tspan class="m">·░░</tspan><tspan class="s">: </tspan>\<tspan class="s">░▒▓</tspan>/ <tspan class="s">:</tspan><tspan class="m">░░·</tspan>|</tspan>
+    <tspan x="26" y="446">         ||<tspan class="s">____---':'------</tspan>| |<tspan class="m">·</tspan>| |<tspan class="s">------':'---____</tspan>||              |<tspan class="m">·░░</tspan><tspan class="s">:  </tspan>\_/  <tspan class="s">:</tspan><tspan class="m">░░·</tspan>|</tspan>
+    <tspan x="26" y="461">         |\────────────────/<tspan class="s">▓</tspan>|<tspan class="m">·</tspan>|<tspan class="s">▓</tspan>\────────────────/|             /<tspan class="m">·░░░</tspan><tspan class="s">:  </tspan>|<tspan class="m">·</tspan>|  <tspan class="s">:</tspan><tspan class="m">░░░·</tspan>\</tspan>
+    <tspan x="26" y="476">          |               /<tspan class="s">▓</tspan>/|<tspan class="m">·</tspan>|\<tspan class="s">▓</tspan>\               |            ,'<tspan class="m">·░░░░  </tspan>/|<tspan class="m">·</tspan>|\  <tspan class="m">░░░░·</tspan>',</tspan>
+    <tspan x="26" y="491">          <tspan class="m">|            </tspan>_,/<tspan class="s">▓</tspan>/ |<tspan class="m">·</tspan>| \<tspan class="s">▓</tspan>\,_            <tspan class="m">|         </tspan>,-'<tspan class="m">·░░░░   </tspan>| |<tspan class="m">·</tspan>| |   <tspan class="m">░░░░·</tspan>'-,</tspan>
+    <tspan x="26" y="506">    <tspan class="s">*     </tspan><tspan class="m">|         </tspan>_,' /<tspan class="s">▓</tspan>/| |<tspan class="m">·</tspan>| |\<tspan class="s">▓</tspan>\ ',_         <tspan class="m">|      </tspan>,-'<tspan class="m">·░░░░  :   </tspan>| |<tspan class="m">·</tspan>| |   <tspan class="m">:  ░░░░·</tspan>'-,</tspan>
+    <tspan x="26" y="521">          <tspan class="m">|       </tspan>,'   /<tspan class="s">▓</tspan>/ | |<tspan class="m">·</tspan>| | \<tspan class="s">▓</tspan>\   ',       <tspan class="m">|   </tspan>^,'<tspan class="m">·░░░  :   </tspan><tspan class="d">·   </tspan>| |<tspan class="m">·</tspan>| |   <tspan class="d">·   </tspan><tspan class="m">:  ░░░·</tspan>',^</tspan>
+    <tspan x="26" y="536">          <tspan class="m">|     </tspan>,'    /_/  | |<tspan class="m">·</tspan>| |  \_\    ',     <tspan class="m">|  </tspan>/|·<tspan class="m">░░     :       </tspan>| |<tspan class="m">·</tspan>| |       <tspan class="m">:     ░░</tspan>·|\</tspan>
+    <tspan x="26" y="551">          <tspan class="m">|    </tspan>|           |_|_|_|           |    <tspan class="m">|  </tspan>||     =(*)=      | |<tspan class="m">·</tspan>| |       <tspan class="m">:        </tspan>||</tspan>
+    <tspan x="26" y="566">          <tspan class="m">|    </tspan>'-,_        |/<tspan class="s">▒</tspan>|<tspan class="s">▒</tspan>\|        _,-'    <tspan class="m">|  </tspan>||     <tspan class="m">·  :       </tspan>| |<tspan class="m">·</tspan>| |       <tspan class="m">:        </tspan>||</tspan>
+    <tspan x="26" y="581">          <tspan class="m">:        </tspan>'-,____<tspan class="s">|</tspan>═<tspan class="s">▓</tspan>═|═<tspan class="s">▓</tspan>═<tspan class="s">|</tspan>____,-'        <tspan class="m">|  </tspan>||<tspan class="s">____---':'------</tspan>| |<tspan class="m">·</tspan>| |<tspan class="s">------':'---____</tspan>||</tspan>
+    <tspan x="26" y="596">          <tspan class="m">:               </tspan>\══/v\══/               <tspan class="m">:  </tspan>|\────────────────/<tspan class="s">▓</tspan>|<tspan class="m">·</tspan>|<tspan class="s">▓</tspan>\────────────────/|    <tspan class="m">·</tspan></tspan>
+    <tspan x="26" y="611">          <tspan class="m">:                                       :   </tspan>|               /<tspan class="s">▓</tspan>/|<tspan class="m">·</tspan>|\<tspan class="s">▓</tspan>\               |</tspan>
+    <tspan x="26" y="626">          <tspan class="m">:                                       :   |            </tspan>_,/<tspan class="s">▓</tspan>/ |<tspan class="m">·</tspan>| \<tspan class="s">▓</tspan>\,_            <tspan class="m">|</tspan></tspan>
+    <tspan x="26" y="641">          <tspan class="m">:                                       :   |         </tspan>_,' /<tspan class="s">▓</tspan>/| |<tspan class="m">·</tspan>| |\<tspan class="s">▓</tspan>\ ',_         <tspan class="m">|</tspan></tspan>
+    <tspan x="26" y="656">          <tspan class="m">:                                       :   |       </tspan>,'   /<tspan class="s">▓</tspan>/ | |<tspan class="m">·</tspan>| | \<tspan class="s">▓</tspan>\   ',       <tspan class="m">|</tspan></tspan>
+    <tspan x="26" y="671">          <tspan class="d">:                                       </tspan><tspan class="m">:   |     </tspan>,'    /_/  | |<tspan class="m">·</tspan>| |  \_\    ',     <tspan class="m">|</tspan></tspan>
+    <tspan x="26" y="686">          <tspan class="d">:                                       :   </tspan><tspan class="m">|    </tspan>|           |_|_|_|           |    <tspan class="m">:</tspan></tspan>
+    <tspan x="26" y="701">     <tspan class="d">.    :                                       :   </tspan><tspan class="m">:    </tspan>'-,_        |/<tspan class="s">▒</tspan>|<tspan class="s">▒</tspan>\|        _,-'    <tspan class="m">:</tspan></tspan>
+    <tspan x="26" y="716">          <tspan class="d">:                                       :   </tspan><tspan class="m">:        </tspan>'-,____<tspan class="s">|</tspan>═<tspan class="s">▓</tspan>═|═<tspan class="s">▓</tspan>═<tspan class="s">|</tspan>____,-'        <tspan class="m">:</tspan></tspan>
+    <tspan x="26" y="731">          <tspan class="d">:                                       :   </tspan><tspan class="m">:               </tspan>\══/v\══/               <tspan class="m">:</tspan></tspan>
+    <tspan x="26" y="746">          <tspan class="d">:                                       :   </tspan><tspan class="m">:                                       </tspan><tspan class="d">:   ·</tspan></tspan>
+    <tspan x="26" y="761">          <tspan class="d">.                                       :   :                                       :</tspan></tspan>
+    <tspan x="26" y="776">          <tspan class="d">.                                       .   :                                       :</tspan></tspan>
+    <tspan x="26" y="791">          <tspan class="d">.                                       .   :                                       :</tspan></tspan>
+    <tspan x="26" y="806">          <tspan class="d">·                                       .   :                                       .</tspan></tspan>
+    <tspan x="26" y="821">          <tspan class="d">·  </tspan><tspan class="m">.-~^^~-.                             </tspan><tspan class="d">·   :                         </tspan><tspan class="m">.-~^^~-.      </tspan><tspan class="d">.</tspan></tspan>
+    <tspan x="26" y="836">          <tspan class="d">·</tspan><tspan class="m">-'        '-.                .-~^^~-.  </tspan><tspan class="d">·   .                      </tspan><tspan class="m">.-'        '-.   </tspan><tspan class="d">·</tspan></tspan>
+    <tspan x="26" y="851">        <tspan class="m">,'   </tspan><tspan class="d">·     </tspan><tspan class="m">░░   '.          .-~'        '-</tspan><tspan class="d">·   .               ~   </tspan><tspan class="m">.-' </tspan><tspan class="d">~ ·     </tspan><tspan class="m">░░   '. </tspan><tspan class="d">·</tspan></tspan>
+    <tspan x="26" y="866">      <tspan class="m">.'  </tspan><tspan class="d">·    </tspan><tspan class="m">░░░░░░░    '-.,   .-'   </tspan><tspan class="d">·      </tspan><tspan class="m">░░   '-.</tspan><tspan class="d">·                </tspan><tspan class="m">.-'   </tspan><tspan class="d">·    </tspan><tspan class="m">░░░░░░░    '.</tspan></tspan>
+    <tspan x="26" y="881">     <tspan class="m">(   ░░   ░░</tspan><tspan class="s">▒▒▒▒</tspan><tspan class="m">░░   ░░   '-'  </tspan><tspan class="d">·    </tspan><tspan class="m">░░░░░░░   ░░  </tspan><tspan class="d">·</tspan><tspan class="m">-.   .-~^~-.  .'   ░░   ░░</tspan><tspan class="s">▒▒▒▒</tspan><tspan class="m">░░   ░░   )</tspan></tspan>
+    <tspan x="26" y="896">      <tspan class="m">'.  ░░░ ░</tspan><tspan class="s">▒▒▒▒▒▒</tspan><tspan class="m">░  ░░░  .-~'  ░░  ░░</tspan><tspan class="s">▒▒▒▒</tspan><tspan class="m">░░  ░░░  ░░ '-'  </tspan><tspan class="d">·  </tspan><tspan class="m">░░'-'   ░░░  ░</tspan><tspan class="s">▒▒▒▒▒▒</tspan><tspan class="m">░  ░░░  .'</tspan></tspan>
+    <tspan x="26" y="911">     <tspan class="m">.-'  ░░░░</tspan><tspan class="s">▒▒▒▒▒▒▒▒</tspan><tspan class="m">░░░░ ,'  </tspan><tspan class="d">·  </tspan><tspan class="m">░░░ ░</tspan><tspan class="s">▒▒▒▒▒▒</tspan><tspan class="m">░  ░░░░  ░░░  </tspan><tspan class="d">·   </tspan><tspan class="m">░░░  ░░   ░░░░</tspan><tspan class="s">▒▒▒▒▒▒▒▒</tspan><tspan class="m">░░░░   '-.</tspan></tspan>
+    <tspan x="26" y="926">    <tspan class="m">(  ░░ ░░░░░</tspan><tspan class="s">▒▒▒▒▒▒▒▒</tspan><tspan class="m">░░░(   ░░  ░░░░</tspan><tspan class="s">▒▒▒▒▒▒▒▒</tspan><tspan class="m">░░░░░  ░░░░░ ░░ ░░░░░ ░░░  ░░░░░</tspan><tspan class="s">▒▒▒▒▒▒▒▒</tspan><tspan class="m">░░░░  ░░ )</tspan></tspan>
+    <tspan x="26" y="941">     <tspan class="d">'. </tspan><tspan class="m">░░░ ░░░░░▒▒▒▒░░░░░ </tspan><tspan class="d">'. </tspan><tspan class="m">░░░ ░░░░░▒▒▒▒▒▒░░░░░  ░░░░░░ ░░░░░░░░░░░░  ░░░░░░▒▒▒▒░░░░░░ ░░░ </tspan><tspan class="d">.'</tspan></tspan>
+    <tspan x="26" y="956">       <tspan class="d">'~-.  ░░░░░░░░░░░░░   '~-.  ░░░░░░░░░░░░░░  ░░░░░░░░░░░░░░░░░░░░   ░░░░░░░░░░░░░  .-~'</tspan></tspan>
+    <tspan x="26" y="971">           <tspan class="d">'~-.._  ·  ░░░░░░     '~-.._  ·  ░░░░░░░░░░░░░░░░░░░░░░░░░  _..-~'  ░░░░  _..-~'</tspan></tspan>
+    <tspan x="26" y="986">                 <tspan class="d">~--..___      ·    ░░░  ~---...____  ·  ░░░░  ·  ____...---~   ___..--~</tspan></tspan>
+    <tspan x="26" y="1001">                          <tspan class="d">~---...___         ·      ~--......--~      ·     ___...---~</tspan></tspan>
+    <tspan x="26" y="1016">                                     <tspan class="d">~~~----.....___     ·     ___.....----~~~</tspan></tspan>
   </text>
-  <text xml:space="preserve" class="burn" fill="url(#burn)" filter="url(#hot)" font-weight="700">
-      <tspan x="30" y="740">                         ▓████▓</tspan>
-      <tspan x="30" y="760">                          ▒██▒</tspan>
-      <tspan x="30" y="780">                           ░░</tspan>
+  <text xml:space="preserve" class="burn1" fill="url(#burn1)" filter="url(#hot)" font-weight="700">
+    <tspan x="26" y="611">                          ▓█▓   ▓█▓</tspan>
+    <tspan x="26" y="626">                          <tspan class="s">▒</tspan>█<tspan class="s">▒   ▒</tspan>█<tspan class="s">▒</tspan></tspan>
+    <tspan x="26" y="641">                          <tspan class="m">░</tspan><tspan class="s">▓</tspan><tspan class="m">░   ░</tspan><tspan class="s">▓</tspan><tspan class="m">░</tspan></tspan>
+    <tspan x="26" y="656">                          <tspan class="s">▒</tspan>█<tspan class="s">▒   ▒</tspan>█<tspan class="s">▒</tspan></tspan>
+    <tspan x="26" y="671">                          <tspan class="m">░▒░   ░▒░</tspan></tspan>
+    <tspan x="26" y="686">                           <tspan class="m">░     ░</tspan></tspan>
+    <tspan x="26" y="701">                           <tspan class="d">:     :</tspan></tspan>
+  </text>
+  <text xml:space="preserve" class="burn2" fill="url(#burn2)" filter="url(#hot)" font-weight="700">
+    <tspan x="26" y="746">                                                                      ▓█▓   ▓█▓</tspan>
+    <tspan x="26" y="761">                                                                      <tspan class="s">▒</tspan>█<tspan class="s">▒   ▒</tspan>█<tspan class="s">▒</tspan></tspan>
+    <tspan x="26" y="776">                                                                      <tspan class="m">░</tspan><tspan class="s">▓</tspan><tspan class="m">░   ░</tspan><tspan class="s">▓</tspan><tspan class="m">░</tspan></tspan>
+    <tspan x="26" y="791">                                                                      <tspan class="s">▒</tspan>▓<tspan class="s">▒   ▒</tspan>▓<tspan class="s">▒</tspan></tspan>
+    <tspan x="26" y="806">                                                                      <tspan class="m">░▒░   ░▒░</tspan></tspan>
+    <tspan x="26" y="821">                                                                       <tspan class="m">░     ░</tspan></tspan>
+    <tspan x="26" y="836">                                                                       <tspan class="d">:     :</tspan></tspan>
   </text>
 </svg>
